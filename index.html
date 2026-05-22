@@ -3,404 +3,297 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sophie Delbart – Conseillère Municipale</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;}
+<title>Carte Professionnelle</title>
 
-:root{
-  --teal-dark:#0F6E56;
-  --teal-mid:#1D9E75;
-  --teal-light:#5DCAA5;
-  --teal-pale:#E1F5EE;
-  --stone:#F7F5F2;
-  --ink:#1A1A1A;
-  --ink-muted:#6B6B6B;
-  --border:#E8E4DF;
-  --white:#FFFFFF;
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
 }
 
 body{
-  font-family:'DM Sans',sans-serif;
-  background:var(--stone);
-  min-height:100vh;
-  display:flex;
-  justify-content:center;
-  align-items:flex-start;
-  padding:0;
+background:#ececec;
+display:flex;
+justify-content:center;
+padding:20px;
 }
 
-.page{
-  width:100%;
-  max-width:420px;
-  min-height:100vh;
-  background:var(--white);
-  position:relative;
-  overflow:hidden;
+.container{
+width:100%;
+max-width:420px;
 }
 
-/* ── HERO ── */
-
-.hero{
-  position:relative;
-  padding:56px 28px 120px;
-  background:var(--white);
-  overflow:hidden;
+.header{
+background:linear-gradient(180deg,#86d7c6,#5f80f7);
+padding:50px 25px 80px;
+border-radius:0 0 20px 20px;
+text-align:center;
+position:relative;
 }
 
-.hero-bg{
-  position:absolute;
-  inset:0;
-  background:linear-gradient(160deg, #E1F5EE 0%, #ffffff 55%);
-  z-index:0;
+.logo{
+width:130px;
+height:130px;
+border-radius:50%;
+background:white;
+object-fit:contain;
+padding:10px;
+margin-bottom:25px;
 }
 
-.hero-circle-1{
-  position:absolute;
-  width:280px;height:280px;
-  border-radius:50%;
-  background:var(--teal-mid);
-  opacity:.06;
-  top:-80px;right:-60px;
-  z-index:0;
-}
-.hero-circle-2{
-  position:absolute;
-  width:160px;height:160px;
-  border-radius:50%;
-  background:var(--teal-light);
-  opacity:.1;
-  bottom:60px;left:-40px;
-  z-index:0;
+.name{
+color:white;
+font-size:34px;
+font-weight:600;
+margin-bottom:15px;
 }
 
-.hero-inner{
-  position:relative;
-  z-index:1;
+.job{
+color:white;
+font-size:18px;
+line-height:1.6;
+font-weight:300;
 }
 
-.logo-wrap{
-  width:96px;height:96px;
-  border-radius:24px;
-  background:var(--white);
-  border:1.5px solid var(--border);
-  display:flex;align-items:center;justify-content:center;
-  overflow:hidden;
-  margin-bottom:24px;
-  box-shadow:0 4px 24px rgba(29,158,117,.12);
+/* FLOATING ICONS */
+
+.floating-icons{
+position:absolute;
+bottom:-35px;
+left:50%;
+transform:translateX(-50%);
+display:flex;
+gap:18px;
 }
 
-.logo-wrap img{
-  width:72px;height:72px;
-  object-fit:contain;
+.icon-btn{
+width:70px;
+height:70px;
+border-radius:50%;
+border:none;
+background:white;
+font-size:28px;
+box-shadow:0 6px 20px rgba(0,0,0,0.12);
+cursor:pointer;
+display:flex;
+justify-content:center;
+align-items:center;
+text-decoration:none;
 }
 
-.logo-initials{
-  font-family:'DM Serif Display',serif;
-  font-size:28px;
-  color:var(--teal-mid);
-  letter-spacing:-1px;
+/* INFO CARD */
+
+.card{
+margin-top:60px;
+background:white;
+border-radius:20px;
+padding:25px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
 }
 
-.hero-eyebrow{
-  font-size:11px;
-  font-weight:500;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  color:var(--teal-dark);
-  margin-bottom:10px;
+.info{
+display:flex;
+gap:15px;
+padding:22px 0;
+border-bottom:1px solid #efefef;
 }
 
-.hero-name{
-  font-family:'DM Serif Display',serif;
-  font-size:38px;
-  line-height:1.05;
-  color:var(--ink);
-  margin-bottom:14px;
-  letter-spacing:-.5px;
+.info:last-child{
+border-bottom:none;
 }
 
-.hero-title{
-  font-size:15px;
-  color:var(--ink-muted);
-  line-height:1.55;
-  font-weight:300;
-  max-width:260px;
+.info-icon{
+width:50px;
+height:50px;
+border-radius:50%;
+background:#f4f4f4;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:22px;
+flex-shrink:0;
 }
 
-/* ── ACTION PILLS ── */
-
-.action-bar{
-  position:absolute;
-  bottom:0;
-  left:0;right:0;
-  padding:0 28px 28px;
-  display:flex;
-  gap:10px;
-  z-index:2;
+.label{
+color:#9b9b9b;
+font-size:15px;
+margin-bottom:5px;
 }
 
-.pill{
-  flex:1;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:7px;
-  padding:13px 8px;
-  border-radius:50px;
-  font-size:13px;
-  font-weight:500;
-  text-decoration:none;
-  border:none;
-  cursor:pointer;
-  transition:transform .15s, box-shadow .15s;
-}
-.pill:active{transform:scale(.97);}
-
-.pill-primary{
-  background:var(--teal-mid);
-  color:var(--white);
-  box-shadow:0 6px 20px rgba(29,158,117,.28);
+.text{
+color:#111;
+font-size:20px;
+line-height:1.5;
+font-weight:500;
 }
 
-.pill-secondary{
-  background:var(--teal-pale);
-  color:var(--teal-dark);
-  border:1px solid rgba(29,158,117,.2);
+.map-btn{
+display:inline-block;
+margin-top:15px;
+background:#eef2ff;
+color:#5f80f7;
+text-decoration:none;
+padding:10px 18px;
+border-radius:20px;
+font-size:14px;
 }
 
-.pill-icon{
-  font-size:16px;
-  line-height:1;
+/* CONTACT BUTTON */
+
+.contact-btn{
+margin-top:25px;
+background:#5f80f7;
+color:white;
+text-decoration:none;
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:12px;
+padding:20px;
+border-radius:15px;
+font-size:22px;
+font-weight:500;
 }
 
-/* ── DIVIDER ── */
-
-.divider{
-  height:1px;
-  background:var(--border);
-  margin:0 28px;
-}
-
-/* ── CARD SECTION ── */
-
-.section{
-  padding:28px 28px 0;
-}
-
-.section-label{
-  font-size:10px;
-  font-weight:500;
-  letter-spacing:.1em;
-  text-transform:uppercase;
-  color:var(--ink-muted);
-  margin-bottom:16px;
-}
-
-/* ── INFO ROWS ── */
-
-.info-list{
-  display:flex;
-  flex-direction:column;
-  gap:4px;
-  margin-bottom:28px;
-}
-
-.info-row{
-  display:flex;
-  align-items:center;
-  gap:14px;
-  padding:14px 16px;
-  background:var(--stone);
-  border-radius:14px;
-  text-decoration:none;
-  transition:background .15s;
-}
-.info-row:hover{background:#EEE9E2;}
-
-.info-row-icon{
-  width:38px;height:38px;
-  border-radius:10px;
-  background:var(--white);
-  border:1px solid var(--border);
-  display:flex;align-items:center;justify-content:center;
-  font-size:17px;
-  flex-shrink:0;
-}
-
-.info-row-body{flex:1;}
-
-.info-row-label{
-  font-size:11px;
-  color:var(--ink-muted);
-  margin-bottom:2px;
-  font-weight:400;
-}
-
-.info-row-text{
-  font-size:15px;
-  color:var(--ink);
-  font-weight:500;
-  line-height:1.35;
-}
-
-.info-row-arrow{
-  font-size:16px;
-  color:var(--ink-muted);
-  opacity:.4;
-}
-
-/* ── MAP LINK ── */
-
-.map-chip{
-  display:inline-flex;
-  align-items:center;
-  gap:5px;
-  margin-top:6px;
-  font-size:12px;
-  font-weight:500;
-  color:var(--teal-dark);
-  background:var(--teal-pale);
-  padding:5px 11px;
-  border-radius:20px;
-  text-decoration:none;
-}
-
-/* ── SAVE BUTTON ── */
-
-.save-btn{
-  margin:4px 28px 36px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  padding:18px;
-  background:var(--ink);
-  color:var(--white);
-  border-radius:16px;
-  font-size:15px;
-  font-weight:500;
-  text-decoration:none;
-  letter-spacing:.01em;
-  transition:background .15s, transform .12s;
-}
-.save-btn:hover{background:#333;}
-.save-btn:active{transform:scale(.98);}
-
-.save-icon{font-size:18px;}
-
-/* ── ACCENT LINE ── */
-
-.accent-line{
-  height:3px;
-  background:linear-gradient(90deg,var(--teal-light),var(--teal-pale));
-  border-radius:0 0 3px 3px;
-}
-
-@media(prefers-color-scheme:dark){
-  :root{
-    --stone:#1A1A1A;
-    --white:#242424;
-    --ink:#F0EDEA;
-    --ink-muted:#9A9590;
-    --border:#333;
-  }
-  .hero-bg{background:linear-gradient(160deg,#0a2d22 0%,#242424 55%);}
-  .logo-wrap{background:#2E2E2E;}
-  .info-row{background:#1F1F1F;}
-  .info-row:hover{background:#2A2A2A;}
-  .info-row-icon{background:#2E2E2E;}
-  .pill-secondary{background:rgba(29,158,117,.15);}
-  .save-btn{background:#F0EDEA;color:#1A1A1A;}
-  .save-btn:hover{background:#D4D0CB;}
-  .map-chip{background:rgba(29,158,117,.15);}
-}
 </style>
+
 </head>
+
 <body>
-<div class="page">
 
-  <div class="accent-line"></div>
+<div class="container">
 
-  <!-- HERO -->
-  <div class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-circle-1"></div>
-    <div class="hero-circle-2"></div>
+<div class="header">
 
-    <div class="hero-inner">
-      <div class="logo-wrap">
-        <img src="Villepinte.jpeg" alt="Ville de Villepinte" onerror="this.parentNode.innerHTML='<span class=\'logo-initials\'>VP</span>'">
-      </div>
-      <div class="hero-eyebrow">Mairie de Villepinte</div>
-      <h1 class="hero-name">Sophie<br>Delbart</h1>
-      <p class="hero-title">Conseillère Municipale déléguée<br>à l'Emploi et à l'Insertion</p>
-    </div>
+<img src="Villepinte.jpeg" class="logo">
 
-    <div class="action-bar">
-      <a href="tel:0627386772" class="pill pill-primary">
-        <span class="pill-icon">📞</span> Appeler
-      </a>
-      <a href="mailto:sdelbart@ville-villepinte.fr" class="pill pill-secondary">
-        <span class="pill-icon">✉️</span> E-mail
-      </a>
-      <a href="https://maps.google.com/?q=Place+de+l'Hôtel+de+ville+Villepinte" target="_blank" class="pill pill-secondary">
-        <span class="pill-icon">📍</span> Carte
-      </a>
-    </div>
-  </div>
+<div class="name">
+Sophie DELBART
+</div>
 
-  <!-- INFOS -->
-  <div class="section" style="margin-top:24px;">
-    <div class="section-label">Coordonnées</div>
-    <div class="info-list">
+<div class="job">
+Conseillère Municipale déléguée<br>
+à l'Emploi et à l'Insertion
+</div>
 
-      <a href="tel:0627386772" class="info-row">
-        <div class="info-row-icon">📞</div>
-        <div class="info-row-body">
-          <div class="info-row-label">Téléphone</div>
-          <div class="info-row-text">06 27 38 67 72</div>
-        </div>
-        <span class="info-row-arrow">›</span>
-      </a>
+<!-- BOUTONS -->
 
-      <a href="mailto:sdelbart@ville-villepinte.fr" class="info-row">
-        <div class="info-row-icon">✉️</div>
-        <div class="info-row-body">
-          <div class="info-row-label">Adresse e-mail</div>
-          <div class="info-row-text">sdelbart@ville-villepinte.fr</div>
-        </div>
-        <span class="info-row-arrow">›</span>
-      </a>
+<div class="floating-icons">
 
-      <div class="info-row" style="align-items:flex-start;cursor:default;">
-        <div class="info-row-icon" style="margin-top:2px;">📍</div>
-        <div class="info-row-body">
-          <div class="info-row-label">Adresse</div>
-          <div class="info-row-text">Place de l'Hôtel de Ville<br>Villepinte, 93420, France</div>
-          <a href="https://maps.google.com/?q=Place+de+l'Hôtel+de+ville+Villepinte" target="_blank" class="map-chip">
-            📍 Afficher sur la carte
-          </a>
-        </div>
-      </div>
+<!-- APPEL -->
 
-      <div class="info-row" style="cursor:default;">
-        <div class="info-row-icon">💼</div>
-        <div class="info-row-body">
-          <div class="info-row-label">Organisation</div>
-          <div class="info-row-text">Mairie de Villepinte</div>
-        </div>
-      </div>
+<a href="tel:0627386772" class="icon-btn">
+📞
+</a>
 
-    </div>
-  </div>
+<!-- EMAIL -->
 
-  <!-- SAVE -->
-  <a href="contact.vcf" download class="save-btn">
-    <span class="save-icon">👤</span>
-    Ajouter à mes contacts
-  </a>
+<a href="mailto:sdelbart@ville-villepinte.fr"
+class="icon-btn">
+✉️
+</a>
+
+<!-- GPS -->
+
+<a href="https://maps.google.com/?q=Place+de+l'Hôtel+de+ville+Villepinte"
+target="_blank"
+class="icon-btn">
+📍
+</a>
 
 </div>
+
+</div>
+
+<!-- CARTE -->
+
+<div class="card">
+
+<div class="info">
+
+<div class="info-icon">📞</div>
+
+<div>
+<div class="label">Téléphone</div>
+<div class="text">0627386772</div>
+</div>
+
+</div>
+
+<div class="info">
+
+<div class="info-icon">✉️</div>
+
+<div>
+<div class="label">Adresse e-mail</div>
+<div class="text">
+sdelbart@ville-villepinte.fr
+</div>
+</div>
+
+</div>
+
+<div class="info">
+
+<div class="info-icon">📍</div>
+
+<div>
+
+<div class="label">Lieu</div>
+
+<div class="text">
+Place de l'Hôtel de ville,
+Villepinte, IDF, 93420,
+France
+</div>
+
+<a href="https://maps.google.com/?q=Place+de+l'Hôtel+de+ville+Villepinte"
+target="_blank"
+class="map-btn">
+Afficher sur la carte
+</a>
+
+</div>
+
+</div>
+
+<div class="info">
+
+<div class="info-icon">💼</div>
+
+<div>
+
+<div class="label">
+Mairie de Villepinte
+</div>
+
+<div class="text">
+Conseillère Municipale déléguée à l'Emploi et à l'Insertion
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- AJOUT CONTACT -->
+
+<a href="contact.vcf"
+download
+class="contact-btn">
+
+👤 Ajouter contact
+
+</a>
+
+</div>
+
 </body>
 </html>
